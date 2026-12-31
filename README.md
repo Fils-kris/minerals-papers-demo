@@ -2,9 +2,13 @@
 
 **Site d'une juriste en droit minier**
 
-[**Voir l'aperçu**](https://fils-kris.github.io/minerals-papers-demo/) · [Portfolio](https://portfolio-kris-memiaghe.onrender.com)
+[**Essayer la maquette**](https://fils-kris.github.io/minerals-papers-demo/) · [Portfolio](https://portfolio-kris-memiaghe.onrender.com)
 
-![Minerals Papers](screenshots/min-accueil.webp)
+![Minerals Papers](screenshots/min.webp)
+
+| Article | Mobile |
+| --- | --- |
+| ![Article](screenshots/min-2.webp) | <img src="screenshots/min-mobile.webp" alt="Mobile" width="220"> |
 
 ## Le besoin
 
@@ -29,7 +33,9 @@ flowchart LR
 
 ## Ce que contient ce dépôt
 
-Un aperçu du site en captures d'écran.
+Une maquette interactive, déjà compilée : publications et recherche, article payant, commentaires, consultation et espace lecteur. Les articles, les avis et les personnes sont fictifs. Aucun paiement ni message n'est envoyé.
+
+Pour se connecter : n'importe quel e-mail et mot de passe. Si un code est demandé : 123456.
 
 Le code source et le serveur ne sont pas publiés ici. Ce dépôt ne contient ni base de données, ni clé, ni donnée d'utilisateur.
 
